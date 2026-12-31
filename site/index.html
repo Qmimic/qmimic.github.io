@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qmimic</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #f8f9fb; --fg: #151d31; --accent: #315df5; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0e1320; --fg: #f3f6ff; --accent: #83a5ff; }
+    }
+    body { margin: 0; background: var(--bg); color: var(--fg); }
+    main { min-height: 100vh; min-height: 100svh; display: grid; place-items: center; }
+    h1 {
+      margin: 0;
+      font: 650 clamp(3.5rem, 12vw, 7rem)/1 system-ui, sans-serif;
+      letter-spacing: -.075em;
+      padding-right: .075em;
+    }
+    h1::first-letter { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main><h1>Qmimic</h1></main>
+</body>
+</html>
